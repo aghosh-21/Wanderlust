@@ -1,17 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wanderlust</title>
-</head>
-<body>
+<% layout("/layouts/boilerplate") %>
+
+  <body>
     <h3>All Listings</h3>
-    <a href="/listings/new"><button type="submit" >add new listing</button></a>
-    <ul>
-       <% for(let listing of alllistings) {%>
-         <li><a href="/listings/<%= listing._id %>"><%=listing.title%></a></li>  
-       <% }%>
-    </ul>
-</body>
-</html>
+    <!-- <a href="/listings/new"><button type="submit" >add new listing</button></a> -->
+    <div class="row row-cols-lg-4 row-cols-md-2 row-cols-sm-1 ">
+      <% for(let listing of alllistings) {%>
+        <a href="/listings/<%= listing._id %>" class="atag">
+      <div class="card col" >
+        <img src="<%= listing.image.url%>" class="card-img-top" style="height:20rem;">
+        <div class="card-body">
+          <p class="card-text"><%= listing.title%></p>
+          <p class="card-number">&#8377 <%=listing.price?.toLocaleString('en-IN')%>/night</p>
+        </div>
+      </div>
+      </a>
+      <% }%>
+    </div>
+
+   
+  </body>
+
+  <!-- <a href="/listings/<'%= listing._id %>">show</a> -->

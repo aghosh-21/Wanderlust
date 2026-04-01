@@ -1,0 +1,81 @@
+*{
+   padding: 0;
+   margin: 0;
+   
+}
+
+.container {
+    
+    background-color: pink;
+}
+ 
+
+/*navbar*/
+.navbar{
+    height: 5rem;
+}
+
+/* icon */
+.fa-house-flag{
+    color: #ff385c;
+    font-size: 2rem;
+}
+
+/*footer*/
+footer{
+    bottom: 0px;
+  display: flex;
+  justify-content: space-between;
+  height: 7rem;
+  align-items: center;
+  
+}
+
+/*footer elements*/
+.footer-info{
+    display: flex;
+    left: 10px;
+    width: 30vw;
+    
+    justify-content: space-around;
+}
+.footer-info a{
+    color: black;
+    text-decoration: none;
+}
+.footer-links{
+    display: flex;
+    width: 20vw;
+    right: 10px;
+    justify-content: space-around;
+}
+.footer-links i{
+    color: black;
+    font-size: 17px !important;
+}
+
+
+/*card*/
+.card{
+    border: none;
+    margin-bottom: 2rem;
+}
+/*card image*/
+.card-img-top{
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+
+.card-body{
+    padding: 0px;
+    
+}
+.card-text{
+    font-weight:600;
+    
+}
+
+.atag{
+    text-decoration: none;
+}

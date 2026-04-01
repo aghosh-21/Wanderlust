@@ -21,6 +21,7 @@ app.set('views',path.join(__dirname,'views'));
 app.use(express.urlencoded({ extended: true }));
 app.use(methodoverride("_method"));
 app.engine('ejs',ejsMate);
+app.use(express.static(path.join(__dirname,"/public")));
 
 app.get('/',(req,res)=>{
     res.send("hi i am root")
@@ -70,6 +71,7 @@ app.put('/listings/:id',async(req,res)=>{
   let {id}=req.params;
 
   await Listing.findByIdAndUpdate(id,{...req.body.listing});
+  console.log({...req.body.listing})
   res.redirect(`/listings/${id}`);
 })
 
