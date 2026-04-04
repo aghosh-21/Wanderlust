@@ -3,11 +3,16 @@
    margin: 0;
    
 }
-
-.container {
-    
-    background-color: pink;
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
+
+ .container {
+    flex: 1;
+    /* background-color: pink; */
+} 
  
 
 /*navbar*/
@@ -28,6 +33,7 @@ footer{
   justify-content: space-between;
   height: 7rem;
   align-items: center;
+  background-color: antiquewhite;
   
 }
 
@@ -78,4 +84,8 @@ footer{
 
 .atag{
     text-decoration: none;
+}
+.btn{
+    background-color: #ff385c;
+    border: none;
 }
