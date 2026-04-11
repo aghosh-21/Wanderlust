@@ -85,7 +85,25 @@ footer{
 .atag{
     text-decoration: none;
 }
+
+/* all add-edit button */
 .btn{
     background-color: #ff385c;
     border: none;
 }
+
+/* show page */
+.show-img{
+    width: 100vw;
+    height: 40vh;
+}
+
+.btn{
+    margin: 0px 20px 20px 20px ;
+    padding: 5px 25px 5px 25px;
+}
+.two-btn{
+    display: flex;
+    
+}
+/* ar button bagate parbo na */
